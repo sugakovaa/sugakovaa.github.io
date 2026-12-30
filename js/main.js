@@ -226,11 +226,8 @@ function renderCards() {
   updatePager();
 }
 
-// Последняя страница всегда полная: показывает последние четыре проекта
-const pageStart = (n) => Math.max(0, Math.min(n * PER_PAGE, PROJECTS.length - PER_PAGE));
-
 function updatePager() {
-  const start = pageStart(page);
+  const start = page * PER_PAGE;
   $$(".card", cards).forEach((c, i) => c.classList.toggle("is-off", i < start || i >= start + PER_PAGE));
   $("#pagerCurrent").textContent = pad((carousel.matches ? slide : page) + 1);
   $("#pagerTotal").textContent = pad(carousel.matches ? PROJECTS.length : pageCount);
