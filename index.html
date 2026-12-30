@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Арина Сугакова — дизайн выставочных стендов</title>
+  <meta name="description" content="Портфолио Арины Сугаковой: выставочные стенды, 3D-моделирование, пространственные концепции.">
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- ============ OPEN GRAPH ============
+       При смене домена замените адрес сайта во всех строках ниже -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sugakova — Exhibition Design">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Арина Сугакова — дизайн выставочных стендов">
+  <meta property="og:description" content="Проектирую пространства, которые становятся продолжением бренда. Выставочные стенды, 3D-моделирование, визуализация.">
+  <meta property="og:url" content="https://sugakovaa.github.io/">
+  <meta property="og:image" content="https://sugakovaa.github.io/images/og-cover.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Стенд «Мираторг» с красным быком, дизайн Арины Сугаковой">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Арина Сугакова — дизайн выставочных стендов">
+  <meta name="twitter:description" content="Проектирую пространства, которые становятся продолжением бренда.">
+  <meta name="twitter:image" content="https://sugakovaa.github.io/images/og-cover.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css?v=4">
+</head>
+<body>
+
+  <!-- ============ ШАПКА ============ -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="Sugakova">
+        <span class="logo__name">SUGAKOVA</span>
+        <span class="logo__sub">EXHIBITION DESIGN</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#projects" data-i18n="nav.projects">Проекты</a>
+        <a href="#about" data-i18n="nav.about">Обо мне</a>
+        <a href="#contacts" data-i18n="nav.contacts">Контакты</a>
+      </nav>
+
+      <div class="header__right">
+        <button class="lang" id="langToggle" type="button" aria-label="Switch language">
+          <span data-lang="en">EN</span> / <span data-lang="ru">RU</span>
+        </button>
+        <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ ГЛАВНЫЙ ЭКРАН ============ -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <h1 class="hero__title reveal">
+            <span data-i18n="hero.title" data-i18n-html>Проектирую пространства, которые становятся продолжением бренда.</span>
+            <svg class="hero__arrow" viewBox="0 0 104 14" aria-hidden="true"><path d="M0 7h101M95 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+          </h1>
+          <p class="hero__lead reveal" data-i18n="hero.lead">Выставочные стенды · Архитектура ·<br>Пространственные концепции</p>
+          <a href="#projects" class="circle-link reveal">
+            <span class="circle-btn" aria-hidden="true">
+              <svg viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+            </span>
+            <span data-i18n="hero.cta" data-i18n-html>Смотреть<br>проекты</span>
+          </a>
+        </div>
+
+        <div class="hero__visual reveal">
+          <!-- Картинка главного экрана: замените images/hero.webp -->
+          <svg class="hero__svg" viewBox="0 0 640 480" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Выставочный стенд">
+            <defs>
+              <clipPath id="heroBlob">
+                <path d="M48 214C40 150 70 112 150 92L580 30c40-6 60 8 60 40v330c0 26-18 38-46 40-150 12-290 22-420 0C70 432 56 300 48 214Z"/>
+              </clipPath>
+            </defs>
+            <path class="hero__line" d="M188 70C300 10 520-10 640 8"/>
+            <path class="hero__line" d="M32 240C20 360 90 470 260 476c140 5 300-8 380-28"/>
+            <image href="images/hero.webp" x="0" y="20" width="640" height="440" preserveAspectRatio="xMidYMid slice" clip-path="url(#heroBlob)"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ПРОЕКТЫ ============ -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title" data-i18n="projects.title" data-i18n-html>Избранные<br>проекты</h2>
+          <span class="section-line"></span>
+          <div class="pager">
+            <span class="pager__count"><span id="pagerCurrent">01</span> / <span id="pagerTotal">03</span></span>
+            <button class="circle-btn" id="prevBtn" type="button" aria-label="Предыдущие проекты">
+              <svg viewBox="0 0 16 16"><path d="M13 8H3M7 4 3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+            </button>
+            <button class="circle-btn" id="nextBtn" type="button" aria-label="Следующие проекты">
+              <svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Карточки создаются из списка PROJECTS в js/main.js -->
+        <div class="cards" id="cards"></div>
+      </div>
+    </section>
+
+    <!-- ============ ОТ ИДЕИ ДО ПРОСТРАНСТВА ============ -->
+    <section class="process">
+      <svg class="ribbon" viewBox="0 0 400 520" aria-hidden="true">
+        <defs>
+          <linearGradient id="rib1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#f7d9e2"/>
+            <stop offset=".5" stop-color="#e8a9bd"/>
+            <stop offset="1" stop-color="#f9e6ec"/>
+          </linearGradient>
+          <linearGradient id="rib2" x1="1" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#fff"/>
+            <stop offset=".6" stop-color="#f4c7d4"/>
+            <stop offset="1" stop-color="#fff"/>
+          </linearGradient>
+          <filter id="ribBlur"><feGaussianBlur stdDeviation="6"/></filter>
+        </defs>
+        <g fill="none" stroke-linecap="round">
+          <path d="M380 10C200 40 140 160 250 240s140 200-20 300" stroke="url(#rib1)" stroke-width="70" opacity=".35" filter="url(#ribBlur)"/>
+          <path d="M380 10C200 40 140 160 250 240s140 200-20 300" stroke="url(#rib1)" stroke-width="44" opacity=".55"/>
+          <path d="M380 10C200 40 140 160 250 240s140 200-20 300" stroke="url(#rib2)" stroke-width="10" opacity=".9"/>
+          <path d="M420 150C300 170 230 260 300 330s60 160-60 220" stroke="url(#rib1)" stroke-width="36" opacity=".45"/>
+          <path d="M420 150C300 170 230 260 300 330s60 160-60 220" stroke="url(#rib2)" stroke-width="6" opacity=".9"/>
+        </g>
+      </svg>
+
+      <div class="container process__inner">
+        <div class="process__text reveal">
+          <div class="process__head">
+            <h2 class="section-title section-title--lg" data-i18n="process.title" data-i18n-html>От идеи<br>до пространства.</h2>
+            <span class="section-line"></span>
+          </div>
+          <p class="process__list" data-i18n="process.list">Концепция · 3D-моделирование · Планировка · Визуализация</p>
+          <a href="#contacts" class="btn-dark">
+            <span data-i18n="process.cta">Обсудить проект</span>
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+          </a>
+        </div>
+
+        <ul class="features reveal">
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 27 9.5v13L16 29 5 22.5v-13Z M5 9.5 16 16l11-6.5M16 16v13" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/></svg>
+            <span data-i18n="feat.1" data-i18n-html>Гибкий подход<br>к задачам</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 5h14l6 7-13 16L3 12Z M3 12h26M13 5l-3 7 6 16 6-16-3-7" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/></svg>
+            <span data-i18n="feat.2" data-i18n-html>Эстетика<br>и функциональность</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2c.6 7.4 6.6 13.4 14 14-7.4.6-13.4 6.6-14 14-.6-7.4-6.6-13.4-14-14 7.4-.6 13.4-6.6 14-14Z" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/></svg>
+            <span data-i18n="feat.3" data-i18n-html>Опыт в разных<br>жанрах</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 30 28H2Z M16 3v25" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/></svg>
+            <span data-i18n="feat.4" data-i18n-html>Полный цикл<br>реализации</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ОБО МНЕ ============ -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title" data-i18n="about.title">Обо мне</h2>
+          <span class="section-line"></span>
+        </div>
+
+        <div class="about__intro reveal">
+          <div>
+            <p class="about__name" data-i18n="about.name">Арина Сугакова</p>
+            <p class="about__role" data-i18n="about.role">Дизайнер выставочных стендов · Промышленный дизайнер</p>
+          </div>
+          <p class="about__bio" data-i18n="about.bio">Промышленный дизайнер с навыками 3D-моделирования, а также рисования от руки. Тяготею к созданию футуристичных плавных форм в моделях, которые распечатываются на 3D-принтере. Имею отличное пространственное мышление и воображение.</p>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__col reveal">
+            <h3 class="about__label" data-i18n="about.exp">Опыт</h3>
+            <ul class="timeline">
+              <li>
+                <span class="timeline__date">2025 — 2026</span>
+                <div>
+                  <p class="timeline__title" data-i18n="exp.1.title">Дизайнер выставочных стендов</p>
+                  <p class="timeline__place">«Diamond Communication» · Full-time</p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline__date">2024</span>
+                <div>
+                  <p class="timeline__title" data-i18n="exp.2.title">Промышленный дизайнер (отдел ПТО)</p>
+                  <p class="timeline__place" data-i18n="exp.2.place">РК «Идея» · Full-time</p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline__date">2023 — 2024</span>
+                <div>
+                  <p class="timeline__title" data-i18n="exp.3.title">Преподаватель по 3D-моделированию</p>
+                  <p class="timeline__place" data-i18n="exp.3.place">Колледж при МАУ</p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline__date" data-i18n="exp.4.date">Фриланс</span>
+                <div>
+                  <p class="timeline__title" data-i18n="exp.4.title">3D-моделирование для разных целей</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="about__col reveal">
+            <h3 class="about__label" data-i18n="about.edu">Образование</h3>
+            <ul class="timeline">
+              <li>
+                <span class="timeline__date">2019 — 2023</span>
+                <div>
+                  <p class="timeline__title" data-i18n="edu.1.title">Мурманский арктический университет</p>
+                  <p class="timeline__place" data-i18n="edu.1.place">Графический дизайнер</p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline__date">2015 — 2019</span>
+                <div>
+                  <p class="timeline__title" data-i18n="edu.2.title">Мурманский технологический колледж сервиса</p>
+                  <p class="timeline__place" data-i18n="edu.2.place">Художник-оформитель</p>
+                </div>
+              </li>
+            </ul>
+
+            <h3 class="about__label about__label--gap" data-i18n="about.tools">Программы</h3>
+            <ul class="chips">
+              <li>Blender</li><li>ZBrush</li><li>Substance 3D Painter</li><li>Marmoset Toolbag</li>
+              <li>Marvelous Designer</li><li>Photoshop</li><li>CorelDRAW</li><li>Figma</li><li>SketchBook</li>
+            </ul>
+
+            <h3 class="about__label about__label--gap" data-i18n="about.skills">Навыки</h3>
+            <ul class="skills">
+              <li data-i18n="skill.1">3D-моделирование</li>
+              <li data-i18n="skill.2">Моделирование под 3D-печать</li>
+              <li data-i18n="skill.3">Работа с ИИ для разных задач</li>
+              <li data-i18n="skill.4">Векторная графика</li>
+              <li data-i18n="skill.5">Художественная анатомия</li>
+              <li data-i18n="skill.6">Скетчинг</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ КОНТАКТЫ ============ -->
+    <section class="contacts" id="contacts">
+      <div class="container contacts__inner reveal">
+        <h2 class="contacts__title" data-i18n="contacts.title" data-i18n-html>Давайте создадим<br>ваше пространство</h2>
+        <ul class="contacts__list">
+          <li><span class="contacts__label">Telegram</span><a href="https://t.me/Dizarina" target="_blank" rel="noopener">@Dizarina</a></li>
+          <li><span class="contacts__label">E-mail</span><a href="mailto:SugakovaArina@yandex.ru">SugakovaArina@yandex.ru</a></li>
+        </ul>
+      </div>
+      <div class="container footer">
+        <span data-i18n="footer.copy">© 2026 Арина Сугакова</span>
+        <a href="#top" data-i18n="footer.up">Наверх ↑</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ ПРОСМОТР ПРОЕКТА ============ -->
+  <dialog class="viewer" id="viewer">
+    <div class="viewer__inner">
+      <button class="viewer__close" id="viewerClose" type="button" aria-label="Закрыть">
+        <svg viewBox="0 0 16 16"><path d="M3 3l10 10M13 3 3 13" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+      </button>
+      <div class="viewer__stage" id="viewerStage">
+        <img id="viewerImg" alt="">
+        <span class="viewer__shot" id="viewerShot" aria-live="polite"></span>
+        <button class="circle-btn viewer__nav viewer__nav--prev" id="shotPrev" type="button" aria-label="Предыдущий кадр">
+          <svg viewBox="0 0 16 16"><path d="M13 8H3M7 4 3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+        </button>
+        <button class="circle-btn viewer__nav viewer__nav--next" id="shotNext" type="button" aria-label="Следующий кадр">
+          <svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+        </button>
+      </div>
+      <div class="viewer__thumbs" id="viewerThumbs"></div>
+      <div class="viewer__info">
+        <div>
+          <p class="viewer__tag" id="viewerTag"></p>
+          <h3 class="viewer__title" id="viewerTitle"></h3>
+          <p class="viewer__desc" id="viewerDesc"></p>
+        </div>
+        <div class="pager">
+          <span class="pager__count" id="viewerCount"></span>
+          <button class="circle-btn" id="viewerPrev" type="button" aria-label="Предыдущий проект">
+            <svg viewBox="0 0 16 16"><path d="M13 8H3M7 4 3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+          </button>
+          <button class="circle-btn" id="viewerNext" type="button" aria-label="Следующий проект">
+            <svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/main.js?v=5"></script>
+</body>
+</html>
